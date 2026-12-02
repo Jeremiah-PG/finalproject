@@ -47,7 +47,7 @@ patterns, one on policy histories and before-and-after comparisons.
 
 ##### AI Usage
 
-Used AI - Claude - Sonet 5.5 to help create the proposal document.
+Used AI - Claude - Sonnet 5.5 to help create the proposal document.
 Prompts: 1. I’m working on a project proposal for analysing data between
 the gunleg dataset and the cdcmurd dataset for checking the difference
 in deaths before and after laws are passed; help me structure the

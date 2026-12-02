@@ -22,7 +22,7 @@ Exposure: pre-adaptation versus post-adoption status for permit-less
 concealed carry. Adoption years are excluded from primary comparisons.
 Outcome: annual age-adjusted homicide mortality rate per 100,000
 residents (continuous), including firearm and nonfirearm homicides.
-Missing or suppressed values stay missing.
+Missing values are not removed from the analysis.
 
 ### Analysis
 
@@ -44,3 +44,12 @@ associations, not causal policy effects.
 
 An R package and public pkgdown site with two vignettes: one on homicide
 patterns, one on policy histories and before-and-after comparisons.
+
+##### AI Usage
+
+Used AI - Claude - Sonet 5.5 to help create the proposal document.
+Prompts: 1. I’m working on a project proposal for analysing data between
+the gunleg dataset and the cdcmurd dataset for checking the difference
+in deaths before and after laws are passed; help me structure the
+proposal in a coherent way 2. only looking at top 5 states with highest
+death rate and comparing before and after effects
